@@ -13,26 +13,6 @@ A comprehensive guide to creating realistic AI avatar videos using **Google Gemi
 
 ---
 
-# Table of Contents
-
-- Overview
-- Features
-- Prerequisites
-- Creating Your Personal Avatar
-- Creating Videos
-- Prompt Engineering
-- JSON Prompting
-- Using the Same Avatar in Google Flow
-- Creating Videos with Veo
-- Google AI Pro Subscription
-- Google Flow Credits
-- Free Google AI Pro with Jio
-- Repository Structure
-- Best Practices
-- References
-
----
-
 # Overview
 
 Google Gemini now allows you to create a **Personal Avatar** that can speak naturally in AI-generated videos.
@@ -45,23 +25,6 @@ Once your avatar is created, it can be reused across Google's AI ecosystem, incl
 - Other supported Google AI creative tools
 
 This means you only need to create your avatar once.
-
----
-
-# Features
-
-This repository includes:
-
-- Step-by-step setup guide
-- Avatar creation walkthrough
-- Prompt engineering examples
-- JSON prompt examples
-- Google Flow integration
-- Veo video generation workflow
-- Best practices
-- Sample prompts
-- Screenshots
-- Example videos
 
 ---
 
@@ -89,10 +52,13 @@ Before getting started, you need:
 1. Click **Add Files**
 2. Select **More Uploads**
 3. Choose **Avatar**
-4. Scan the QR code
-5. Record your face and voice
-6. Wait for processing
-7. Click **Use Avatar**
+
+   <img width="820" height="549" alt="Screenshot 2026-07-20 at 8 10 24 AM" src="https://github.com/user-attachments/assets/0e149f74-cd66-479c-b94a-49adeacfc3ce" />
+
+5. Scan the QR code
+6. Record your face and voice
+7. Wait for processing
+8. Click **Use Avatar**
 
 > This setup is only required once.
 
@@ -102,9 +68,12 @@ Before getting started, you need:
 
 1. Start a new Gemini chat.
 2. Select your personal avatar.
-3. Write your prompt.
-4. Generate the video.
-5. Review the output.
+
+   <img width="772" height="414" alt="Screenshot 2026-07-20 at 8 13 39 AM" src="https://github.com/user-attachments/assets/5c1b3bca-232f-4ee3-83d3-4240c69f5b9c" />
+
+4. Write your prompt.
+5. Generate the video.
+6. Review the output.
 
 ---
 
@@ -313,33 +282,3 @@ The offer includes access to Google AI Pro features such as Gemini, Flow, Veo, a
 
 ---
 
-# Screenshots
-
-This repository includes screenshots demonstrating:
-
-- Avatar creation
-- Gemini interface
-- Prompt examples
-- Generated videos
-- Google Flow workflow
-- Veo generation
-
----
-
-# References
-
-- Google Gemini Documentation
-- Google AI Pro Documentation
-- Google Flow Documentation
-- Google Veo Documentation
-- Jio Google AI Pro Offer Documentation
-
----
-
-## Contributing
-
-Contributions, improvements, prompt examples, and workflow optimizations are welcome. Feel free to open an issue or submit a pull request.
-
-## License
-
-This repository is intended for educational purposes. Please ensure your use of Google AI services complies with Google's terms of service.
