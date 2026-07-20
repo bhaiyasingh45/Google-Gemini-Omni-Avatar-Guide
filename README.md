@@ -71,9 +71,10 @@ Before getting started, you need:
 
    <img width="772" height="414" alt="Screenshot 2026-07-20 at 8 13 39 AM" src="https://github.com/user-attachments/assets/5c1b3bca-232f-4ee3-83d3-4240c69f5b9c" />
 
-4. Write your prompt.
-5. Generate the video.
-6. Review the output.
+4. You can also upload other images that you want to include in the video.
+5. Write your prompt.
+6. Generate the video.
+7. Review the output & refine.
 
 ---
 
