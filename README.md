@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/ea3bf159-c8d5-42f2-9272-768338f5d227
+
 # Google Gemini Omni Avatar Guide
 
 A comprehensive guide to creating realistic AI avatar videos using **Google Gemini Omni**. This repository covers avatar creation, prompt engineering, JSON prompting, Google Flow integration, Veo video generation, subscription details, credits, and best practices.
